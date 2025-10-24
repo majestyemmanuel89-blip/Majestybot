@@ -1,0 +1,14 @@
+{
+  "name": "majesty-bot",
+  "version": "1.0.0",
+  "description": "MAJESTY WhatsApp Bot using Baileys and Pairing Code",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "@adiwajshing/baileys": "^6.6.0",
+    "fs-extra": "^11.1.1",
+    "pino": "^8.14.1"
+  }
+}
